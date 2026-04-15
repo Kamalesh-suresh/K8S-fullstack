@@ -1,0 +1,21 @@
+# Dependencies
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+
+# Environment files (never commit secrets)
+backend/.env
+frontend/.env
+
+# Go binary
+backend/app
+
+# eksctl binary (downloaded separately)
+eksctl_Linux_amd64.tar.gz
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
